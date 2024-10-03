@@ -1,0 +1,1 @@
+https://medium.com/@tucsonblockchain/sovereign-id-examined-for-debate-and-free-speech-5bb8427b6abe
